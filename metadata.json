@@ -1,0 +1,9 @@
+{
+  "name": "NaijaExam Pro",
+  "description": "A comprehensive JAMB and WAEC preparation platform featuring AI-powered tutoring, mock exams, and real-time performance analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
